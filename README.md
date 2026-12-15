@@ -1,23 +1,15 @@
-# Alexander Shaturnyi 👋
+![Alexander Shaturnyi — Backend developer](./assets/night-shift.svg)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![ClickHouse](https://img.shields.io/badge/ClickHouse-273949?style=for-the-badge&logo=ClickHouse)
-![MySQL](https://img.shields.io/badge/mysql-3d82b8?style=for-the-badge)
-![Redis](https://img.shields.io/badge/Redis-f3f2f2?style=for-the-badge&logo=Redis)
-![Oracle](https://img.shields.io/badge/Oracle-e52b50?style=for-the-badge&logo=Oracle)
-</br>
-![Django](https://img.shields.io/badge/Django-113228?style=for-the-badge&logo=Django)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Celery](https://img.shields.io/badge/Celery-739a31?style=for-the-badge&logo=Celery)
-![Gin](https://img.shields.io/badge/Gin-008ece?style=for-the-badge)
-![Aiogram](https://img.shields.io/badge/Aiogram-009af7?style=for-the-badge&logo=Aiogram)
-![Aiogram](https://img.shields.io/badge/YandexCloud-f3f2f2?style=for-the-badge&logo=YandexCloud)
+I build APIs and background workers in **Python** and **Go**.
 
-# 🌍 Socials: [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shaturnyi.alexander@gmail.com) [![telegram](https://img.shields.io/badge/Telegram-e9ecec?logo=telegram&logoColor=blue)](https://t.me/A1exander7)
+[Email](mailto:shaturnyi.alexander@gmail.com) · [Telegram](https://t.me/A1exander7) · [All repositories](https://github.com/ShatAlex?tab=repositories)
 
-# 📊 GitHub Stats:
-![](https://nirzak-streak-stats.vercel.app/?user=ShatAlex&theme=one_dark_pro&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ShatAlex&theme=one_dark_pro&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+### Selected projects
+
+- **[CSV-API](https://github.com/ShatAlex/CSV-API)** lets you sort and filter rows from uploaded files.
+- **[go-chat](https://github.com/ShatAlex/go-chat)** runs real-time chat rooms over WebSockets.
+- **[TradingApp](https://github.com/ShatAlex/TradingApp)** tracks stock trades and portfolio holdings.
+
+### Tech stack
+
+`FastAPI` `Django` `Gin` `Celery` `aiogram` `PostgreSQL` `ClickHouse` `Redis` `MySQL` `Oracle` `Yandex Cloud`
